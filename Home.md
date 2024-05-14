@@ -1,6 +1,6 @@
 # Welcome to the DscResource.Base wiki
 
-<sup>*DscResource.Base v1.1.1-preview0001*</sup>
+<sup>*DscResource.Base v1.1.1-preview0002*</sup>
 
 Here you will find all the information you need to make use of the class
 `ResourceBase`.
