@@ -1,6 +1,6 @@
 # Welcome to the DscResource.Base wiki
 
-<sup>*DscResource.Base v1.3.0*</sup>
+<sup>*DscResource.Base v1.4.0-preview0001*</sup>
 
 Here you will find all the information you need to make use of the class
 `ResourceBase`.
@@ -9,7 +9,9 @@ Please leave comments, feature requests, and bug reports for this module in
 the [issues section](https://github.com/dsccommunity/DscResource.Base/issues)
 for this repository.
 
-## Getting started
+## Getting Started
+
+Find out how to use this base class in [getting started](https://github.com/dsccommunity/DscResource.Base/wiki/Getting-started).
 
 ## Prerequisites
 
