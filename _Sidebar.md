@@ -1,4 +1,5 @@
-# DscResource.Base Module
- 
-- [Getting-started](Getting-started)
-- [Home](Home)
+﻿[Home](Home)
+
+### Documentation
+
+- [Getting started](Getting-started)

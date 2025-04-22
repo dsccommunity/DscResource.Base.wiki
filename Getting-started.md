@@ -1,7 +1,3 @@
----
-Category: Documentation
----
-
 This module provides a base class for creating DSC resources.
 
 Assuming you are using the DscCommunity Sampler template, add `DscResource.Base` to your `RequiredModules.psd1`.
@@ -304,4 +300,5 @@ ConvertFrom-StringData @'
     MyLocalizedStringKey = This is a localized string with a passed in value '{0}'. (MD0001)
 '@
 ```
+
 
